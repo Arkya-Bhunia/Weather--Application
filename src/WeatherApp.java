@@ -132,7 +132,7 @@ public class WeatherApp {
         try {
             // Test the application by fetching weather for a city.
             // Replace "London" with any city you want.
-            WeatherData data = app.getWeatherByCity("Delhi");
+            WeatherData data = app.getWeatherByCity("Hydrabad");
 
             if (data != null) {
                 System.out.println("Weather for: " + data.getCityName());
